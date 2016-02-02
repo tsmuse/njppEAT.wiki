@@ -7,4 +7,4 @@ This is a table of contents because I think we need one...
 * [Brainstorm 3] (https://github.com/tsmuse/njppEAT/wiki/Brainstorm-3)
 
 ## Testing
-* Testing Script R1
+* [Testing Script R1](https://github.com/tsmuse/njppEAT/wiki/Testing-Script-R1)
