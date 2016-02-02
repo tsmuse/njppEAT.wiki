@@ -1,6 +1,6 @@
 Made the changes we talked about yesterday in BS2 and created a flow that was as simplified as possible but still included all of the main steps we need.
 
-![Simplified Eat Flow](http://github.com/tsmuse/njppEAT/blob/6e7e6f3d5121752f2767775505a26d43b9be9e5e/wiki-assets/SimplifiedEatFlow.JPG)
+![Simplified Eat Flow](http://github.com/tsmuse/njppEAT/blob/master/wiki-assets/SimplifiedEatFlow.JPG)
 
 * At the beginning of the form, there is a branch for the people in Assistance Programs and those applying for all foster children that fast-tracks them to the summary.
 * Re-added the screen asking for the number of people in the household. 
