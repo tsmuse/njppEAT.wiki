@@ -15,6 +15,7 @@ Quickly assess the decisions we’ve made and the reliability of the information
 ## Task (to be given to the participant)
 
 Scenario: You are filling out the application to see if you qualify for free or reduced school lunches for your child/children. 
+Moderator: We need to run a few participants through the "short path" and a few through the "long path." To do this we need to break down the scenarios as: 2 all foster children, two on assistance, and two where neither of that is true (long path)
 
 Task: Please fill out the application honestly, but do not include any private information you would not be comfortable sharing with us (e.g. SSN, actual income figures, actual case numbers). Think aloud while filling out the form, including reading the form’s prompts aloud, letting us know what is going through your head while you work with the application. 
 
