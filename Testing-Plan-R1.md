@@ -1,4 +1,4 @@
-# Testing Script -- Revision 1
+# Testing Plan -- Revision 1
 
 ## Goal 
 Quickly assess the decisions we’ve made and the reliability of the information we received in the project brief (because we didn’t get to do any of our own exploratory research) to inform the final prototype we build and submit. 
